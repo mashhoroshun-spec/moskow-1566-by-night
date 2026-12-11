@@ -1,8 +1,8 @@
 {
 	"nodes":[
-		{"id":"14be6d067c6188e5","type":"file","file":"Pasted image 20261209112243.png","x":-114,"y":-640,"width":199,"height":260},
-		{"id":"7fe4328d1bd5f485","type":"file","file":"Pasted image 20261209112554.png","x":-84,"y":-220,"width":140,"height":238},
-		{"id":"25faa0f7944feba6","type":"file","file":"Pasted image 20261209112401.png","x":-360,"y":-220,"width":165,"height":199},
+		{"id":"14be6d067c6188e5","type":"file","file":"картинки/Pasted image 20261209112243.png","x":-114,"y":-640,"width":199,"height":260},
+		{"id":"7fe4328d1bd5f485","type":"file","file":"картинки/Pasted image 20261209112554.png","x":-84,"y":-220,"width":140,"height":238},
+		{"id":"25faa0f7944feba6","type":"file","file":"картинки/Pasted image 20261209112401.png","x":-360,"y":-220,"width":165,"height":199},
 		{"id":"ed651081544faa23","type":"text","text":"Боярыня 1 (Тзимче)","x":-380,"y":-270,"width":205,"height":50,"color":"1"},
 		{"id":"c7b6bbab9b983158","type":"text","text":"Слуги-гули","x":-380,"y":179,"width":205,"height":114},
 		{"id":"434bc9ce6353da80","type":"text","text":"Смертный муж-гуль","x":-380,"y":70,"width":205,"height":50},
@@ -11,16 +11,16 @@
 		{"id":"73be17b4a83eec37","type":"text","text":"Смертный муж-гуль","x":-117,"y":120,"width":205,"height":50},
 		{"id":"67834e2b18da7dde","type":"text","text":"Слуги-гули","x":180,"y":145,"width":205,"height":114},
 		{"id":"8cb403c16a7fbcb2","type":"text","text":"Смертный муж-гуль","x":180,"y":45,"width":205,"height":50},
-		{"id":"1dc10f2a0b11961b","type":"file","file":"Pasted image 20261209114359.png","x":190,"y":-220,"width":185,"height":216},
+		{"id":"1dc10f2a0b11961b","type":"file","file":"картинки/Pasted image 20261209114359.png","x":190,"y":-220,"width":185,"height":216},
 		{"id":"99e6f5bcea5c9301","type":"text","text":"Боярыня 3(Тзимче)","x":180,"y":-270,"width":205,"height":50,"color":"1"},
 		{"id":"2e9c4c1125439051","type":"text","text":"Старейшина (Тзимче)","x":-136,"y":-700,"width":250,"height":60,"color":"1"},
-		{"id":"19072b4af828323d","type":"file","file":"Pasted image 20261209115324.png","x":-660,"y":-122,"width":186,"height":280},
+		{"id":"19072b4af828323d","type":"file","file":"картинки/Pasted image 20261209115324.png","x":-660,"y":-122,"width":186,"height":280},
 		{"id":"9ea5184434f957b8","type":"text","text":"Хранитель мертвых (Каппакодиец)","x":-697,"y":-184,"width":260,"height":55,"color":"6"},
-		{"id":"01cf2e3a6316d603","type":"file","file":"Pasted image 20261209114626.png","x":-674,"y":-563,"width":205,"height":293},
+		{"id":"01cf2e3a6316d603","type":"file","file":"картинки/Pasted image 20261209114626.png","x":-674,"y":-563,"width":205,"height":293},
 		{"id":"8e9c661eeabbc5a8","type":"text","text":"Юродивый (Малкавиан)","x":-697,"y":-623,"width":250,"height":60,"color":"5"},
-		{"id":"def0c25011fa3826","type":"file","file":"Pasted image 20261209120459.png","x":505,"y":-202,"width":400,"height":365},
+		{"id":"def0c25011fa3826","type":"file","file":"картинки/Pasted image 20261209120459.png","x":505,"y":-202,"width":400,"height":365},
 		{"id":"1df600b35da3fb28","type":"text","text":"Волки - 6 (Гангрел)","x":505,"y":-270,"width":250,"height":60,"color":"4"},
-		{"id":"c2f57729785d5c5f","type":"file","file":"Pasted image 20261209120554.png","x":522,"y":-600,"width":216,"height":260},
+		{"id":"c2f57729785d5c5f","type":"file","file":"картинки/Pasted image 20261209120554.png","x":522,"y":-600,"width":216,"height":260},
 		{"id":"99637edc77c83a15","type":"text","text":"Старшина (Гангрел)","x":530,"y":-650,"width":200,"height":50,"color":"4"}
 	],
 	"edges":[

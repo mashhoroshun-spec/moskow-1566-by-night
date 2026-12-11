@@ -8,20 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "112354f7b05f141d",
+            "id": "eadcdfeea47f696a",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Без названия.canvas",
-                "viewState": {
-                  "x": 108.8308067573659,
-                  "y": -108.63958863630154,
-                  "zoom": -0.3333333333333334
-                }
+                "file": "нпс/НПС + туториал.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Без названия"
+              "icon": "lucide-file",
+              "title": "НПС + туториал"
             }
           }
         ]
@@ -191,20 +188,22 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "112354f7b05f141d",
+  "active": "eadcdfeea47f696a",
   "lastOpenFiles": [
-    "Pasted image 20261209120554.png",
-    "Pasted image 20261209120530.png",
-    "Pasted image 20261209120459.png",
-    "Pasted image 20261209120350.png",
-    "Pasted image 20261209120325.png",
-    "Pasted image 20261209115324.png",
-    "Pasted image 20261209114626.png",
-    "Pasted image 20261209114359.png",
-    "Pasted image 20261209112554.png",
-    "Pasted image 20261209112401.png",
-    "Добро пожаловать.md",
-    "Без названия.canvas",
-    "Pasted image 20261209112243.png"
+    "Структура рода.canvas",
+    "картинки/Pasted image 20261209112243.png",
+    "картинки",
+    "нпс/НПС + туториал.md",
+    "нпс",
+    "картинки/Pasted image 20261209120554.png",
+    "картинки/Pasted image 20261209120530.png",
+    "картинки/Pasted image 20261209120459.png",
+    "картинки/Pasted image 20261209120350.png",
+    "картинки/Pasted image 20261209120325.png",
+    "картинки/Pasted image 20261209115324.png",
+    "картинки/Pasted image 20261209114626.png",
+    "картинки/Pasted image 20261209114359.png",
+    "картинки/Pasted image 20261209112554.png",
+    "Добро пожаловать.md"
   ]
 }
